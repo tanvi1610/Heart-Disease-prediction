@@ -80,3 +80,8 @@ Use larger and real world datasets
 
 Deploy the application on cloud platforms
 
+
+Dataset:
+
+“The dataset used in this project was sourced from Kaggle. It contains patient health and lifestyle attributes such as age, cholesterol, blood pressure, smoking habits, and exercise patterns. This dataset is used for predicting the likelihood of heart disease.”
+
